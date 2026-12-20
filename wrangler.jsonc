@@ -1,0 +1,10 @@
+{
+  "name": "my-astro-tutorial-app",
+  "compatibility_date": "2023-12-20", // デプロイする日に更新してください
+  "assets": {
+    "directory": "./dist",
+  },
+  "dev": {
+    "ip": "0.0.0.0",
+  },
+}
